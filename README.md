@@ -3,7 +3,10 @@
 **Systèmes · Réseaux · Cybersécurité · Ingénierie Logicielle (Local-First)**  
 *Systems, Networks, Security & Zero-Daemon Software Engineering — BUT Informatique (IUT d'Orsay, Université Paris-Saclay)*
 
-**[Portfolio](https://ilian-portfolio-kohl.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/ilian-ebp)** · **[GitHub](https://github.com/ilian21012005-bit)**
+**[Portfolio](https://ilian-portfolio-kohl.vercel.app)** · **[Démos I&K](https://ik-demos.pages.dev/)** · **[LinkedIn](https://www.linkedin.com/in/ilian-ebp)** · **[GitHub](https://github.com/ilian21012005-bit)**
+
+> **Disponible en stage (4 mois) :** 18 janvier – 14 mai 2027 · SOC, systèmes ou sécurité réseau · Île-de-France · Français / Anglais B2  
+> *Seeking a 4-month internship (18 January – 14 May 2027) in SOC, systems or network security · Île-de-France · French (native) / English (B2)*
 
 ---
 
@@ -23,7 +26,8 @@ Je conçois des outils **locaux, rapides et vérifiables** : moteurs de sauvegar
 | **[Karu](https://github.com/ilian21012005-bit/karu)** | `C#` · `.NET` · `NVENC` · `FFmpeg` · `LibVLC` | Replay buffer Windows léger sans overlay ni injection dans le jeu (Desktop Duplication `ddagrab` + encodage matériel NVIDIA NVENC), raccourci global `RegisterHotKey`, bibliothèque locale (trim, tags, OCR killfeed) et installateur Inno Setup. |
 | **[Career Copilot FR](https://github.com/ilian21012005-bit/career-copilot-fr)** | `Python` · `FastAPI` · `SQLite WAL/FTS5` · `TypeScript` | Copilote open source (AGPL-3.0) **100 % local et zero-PII** pour stages, alternances et jobs étudiants : filtrage bi-zone, score explicable (XAI), prospection PME via SIRENE, génération de dossiers PDF A4 (Typst), extension MV3 et [démo statique sans inscription](https://ilian21012005-bit.github.io/career-copilot-fr/). |
 | **[ZeroStrike](https://github.com/ilian21012005-bit/ZeroStrike)** | `Node.js` · `Socket.io` · `Phaser 3` · `SQLite` | Jeu de tir tactique LAN jusqu'à 40 joueurs : serveur autoritaire (~60 TPS), grand écran Phaser 3 + smartphones manettes (Nipple.js), classement SQLite (`sql.js`), contrôles CORS / rate-limit et déploiement Docker / Render. |
-| **[ilian-portfolio](https://github.com/ilian21012005-bit/ilian-portfolio)** | `Next.js 16` · `TypeScript` · `Tailwind CSS` | Portfolio bilingue FR/EN documentant mes projets logiciels et labs infrastructure/cybersécurité (GNS3 multi-sites MikroTik IPsec IKEv2, MITRE ATT&CK / Wireshark / Suricata, Active Directory, Prometheus/Grafana, Kubernetes). |
+| **[ilian-portfolio](https://github.com/ilian21012005-bit/ilian-portfolio)** | `Next.js 16` · `TypeScript` · `Tailwind CSS` | Portfolio bilingue FR/EN documentant mes projets logiciels et labs infrastructure/cybersécurité (`gns3-datatricks-site-to-site` multi-sites MikroTik IPsec IKEv2 — dépôt privé, MITRE ATT&CK / Wireshark / Suricata, Active Directory, Prometheus/Grafana, Kubernetes). |
+| **[Démos I&K](https://ik-demos.pages.dev/)** *(vitrine)* | `Astro 7` · `Tailwind CSS v4` · `Cloudflare Pages` | Galerie statique de 8 modèles en marque blanche conformes WCAG 2.2 AA pour commerces et services locaux (dépôt `demo-ik` privé ; dépôt historique `sites-commerces` archivé). |
 
 ---
 
